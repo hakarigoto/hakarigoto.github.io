@@ -113,7 +113,7 @@
      条件: カードの50%以上が1秒以上継続表示・同一PV内 action_id で1回・IntersectionObserver。
      送信はページ構造由来の5項目のみ。入力金額・計算結果・診断回答・地域は送信しない。
      導線の位置・見出し・文言・リンク先はこの変更では触っていない(計測の追加のみ)。 */
-  var BRIDGE_ACTION_IDS = ["bike-insurance-compare", "bike-disposal-compare"];
+  var BRIDGE_ACTION_IDS = ["bike-insurance-compare", "bike-disposal-compare", "pet-jushin-memo", "pet-iryohi-sonae"];
 
   function pageIdFromPath() {
     var segs = location.pathname.split("/").filter(function (s) { return s; });
